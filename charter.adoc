@@ -88,16 +88,18 @@ optional requirements in version 2.0.
 The TG shall define requirements for virtual server platforms. Early in the
 development cycle, it shall decide whether those requirements belong in the
 Server Platform Specification or in a separate specification.
+If the TG chooses a separate specification, that specification shall also be
+covered by this charter.
 
 The work shall include:
 
 * Classifying the version 1.0 requirements as required, optional, or not
   applicable for a virtual platform, and defining any necessary additions.
 * Defining the platform requirements needed for direct device assignment, in
-  coordination with the Server SoC Task Group.
+  coordination with the Server SoC II TG.
 * Defining a stable guest-visible ISA baseline, including the treatment of
   optional extensions and configurable architectural state, in coordination
-  with the Profiles Working Group.
+  with the Profiles SIG.
 * Defining the platform guarantees needed to support VM live migration.
 
 === Review Optional Requirements
@@ -138,7 +140,8 @@ The TG shall also identify one or more reference platforms suitable for test
 development. The QEMU server platform model is the initial candidate. The TG
 shall also consider a physical implementation or a virtual model that closely
 matches one. A substantially complete test specification is a prerequisite for
-version 2.0 ratification.
+version 2.0 ratification. The version 2.0 ratification plan shall define the
+criteria used to judge substantial completeness.
 
 === Maintain Version 1.0
 
@@ -163,13 +166,13 @@ The specification will not define:
 
 To fulfill these objectives, the Server Platform Task Group will work with:
 
-* The Profiles Working Group on ISA profile updates and guest-visible ISA
+* The Profiles SIG on ISA profile updates and guest-visible ISA
   consistency.
 * The Hypervisors SIG on virtual-platform and live-migration requirements.
 * The Boot and Runtime Services Task Group on firmware requirements.
-* The Server SoC Task Group on hardware requirements, including support for
+* The Server SoC II TG on hardware requirements, including support for
   virtual-machine device assignment.
-* The Platform Security Model Task Group on platform security and attestation.
+* The Security Model TG on platform security and attestation.
 * The CoVE and CoVE-IO Task Groups on confidential-computing interfaces.
 * The Certification Steering Committee on test and certification strategy.
 
