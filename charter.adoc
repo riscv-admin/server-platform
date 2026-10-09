@@ -149,6 +149,11 @@ The TG shall continue to review clarification issues and record errata against
 version 1.0. Applicable clarifications and corrections shall be incorporated
 into version 2.0.
 
+Version 2.0 shall be backward compatible with version 1.0 unless a compelling
+technical reason requires an incompatibility. The version 2.0 specification
+shall explicitly document its compatibility relationship with version 1.0,
+including each such incompatibility and its technical justification.
+
 == Exclusions
 
 The specification will not define:
